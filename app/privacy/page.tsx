@@ -264,7 +264,7 @@ export default function Privacy() {
 						</p>
 						<p>
 							<strong>Email: </strong>
-							matchosprivacy@tanqiyang.com
+							privacy@matchos.my
 						</p>
 					</div>
 
